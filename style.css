@@ -1436,3 +1436,92 @@ button {
     justify-content: center;
   }
 }
+
+/* --- DENTARIUM MOCKUP PREVIEW --- */
+.project__mockup-screen--dentarium {
+  background: #0c0d0c;
+  padding: 0;
+  overflow: hidden;
+}
+
+.project__dentarium-preview {
+  font-family: 'Inter', sans-serif;
+  color: #F1EFE5;
+  font-size: 0.75rem;
+}
+
+.project__dentarium-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: rgba(12, 13, 12, 0.8);
+  border-bottom: 1px solid rgba(191, 196, 192, 0.1);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.project__dentarium-logo {
+  font-size: 1.1rem;
+}
+
+.project__dentarium-toggle {
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+
+.project__dentarium-hero {
+  padding: 32px 20px 24px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(198, 245, 90, 0.06) 0%, transparent 100%);
+}
+
+.project__dentarium-badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 50px;
+  background: rgba(198, 245, 90, 0.12);
+  color: #C6F55A;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.project__dentarium-hero h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.project__dentarium-cta {
+  display: inline-block;
+  padding: 6px 18px;
+  background: #C6F55A;
+  color: #101110;
+  border-radius: 10px 3px 10px 3px;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.project__dentarium-services {
+  display: flex;
+  gap: 6px;
+  padding: 12px 16px 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.project__dentarium-services span {
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: rgba(198, 245, 90, 0.08);
+  border: 1px solid rgba(198, 245, 90, 0.12);
+  color: #BFC4C0;
+  font-size: 0.6rem;
+  font-weight: 500;
+}
